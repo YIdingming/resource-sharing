@@ -1,0 +1,12 @@
+# 白名单：整棵树默认忽略，只放行对外分享的内容
+/*
+!/share/
+!/README.md
+!/LICENSE
+!/AGENTS.md
+!/.gitignore
+
+# 系统与缓存垃圾
+Thumbs.db
+.DS_Store
+__pycache__/
