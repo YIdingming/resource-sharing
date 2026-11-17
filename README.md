@@ -11,4 +11,4 @@
 
 | 资源 | 说明 |
 | --- | --- |
-| _暂无_ | |
+| [experiment-report-skills](share/experiment-report-skills/) | 写课程实验与实验报告的两份 AI skill（引导式教学 + 交付文档流水线），含多 agent 工具适配说明 |
